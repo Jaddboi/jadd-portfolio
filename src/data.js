@@ -86,21 +86,11 @@ export const projects = [
 export const skills = [
   {
     category: 'Languages',
-    items: ['Python', 'Java', 'C', 'C#', 'SQL', 'JavaScript', 'TypeScript', 'HTML/CSS', 'Bash', 'R'],
+    items: ['TypeScript', 'JavaScript', 'Python', 'SQL', 'C', 'Java', 'HTML/CSS', 'Bash', 'R'],
   },
   {
     category: 'Frameworks & Libraries',
-    items: [
-      'Next.js',
-      'React.js',
-      'Express.js',
-      'FastAPI',
-      'LangChain',
-      'LangGraph',
-      'Tailwind CSS',
-      'Socket.IO',
-      'discord.js',
-    ],
+    items: ['React.js', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Tailwind CSS', 'Socket.IO', 'discord.js'],
   },
   { category: 'Databases & Backend', items: ['PostgreSQL', 'MongoDB', 'Mongoose', 'Supabase', 'REST APIs'] },
   {
@@ -170,11 +160,9 @@ export const hobbies = [
   },
 ]
 
-// Mirrors Jadd_Akkad_Resume_2026.pdf. Words in **double asterisks** are shown
+// Mirrors Jadd_Akkad_Resume.pdf. Words in **double asterisks** are shown
 // bold, as on the PDF.
 export const resume = {
-  hobbies:
-    'Player and coach on the UofT Marvel Rivals main team (backline in-game leader); former professional Brawlhalla player (ranked #2 in Asia); basketball, rock climbing, chess, violin, and more.',
   education: [
     {
       school: 'University of Toronto',
@@ -182,18 +170,15 @@ export const resume = {
       degree: '**Bachelor of Science in Computer Science, Mathematics, and Statistics**',
       dates: 'Present',
       coursework: [
-        'Data Structures & Algorithms',
-        'Systems Programming',
-        'Operating Systems',
+        'Intro to AI',
         'Databases',
-        'Software Design',
+        'Data Structures & Algorithms',
+        'Operating Systems',
+        'Systems Programming',
+        'Computer Organization',
         'Software Engineering',
         'Information Security',
-        'Computer Organization',
         'Computational Complexity',
-        'Linear Algebra II',
-        'Statistics II',
-        'Intro to AI',
       ],
     },
   ],
@@ -203,12 +188,12 @@ export const resume = {
       role: 'Fullstack Developer Intern',
       dates: 'Jan. 2026 – Apr. 2026',
       points: [
-        'Led development of the **admin dashboard** using **TypeScript, Next.js, and React.js**, centralizing user management, session administration, and analytics.',
-        'Developed **17 FastAPI routes** supporting account administration, session moderation, and analytics.',
-        '**Reduced admin-list rendering time by up to 97%** through pagination, validated using controlled browser tests with 1,000 synthetic records.',
-        '**Reduced database lookups by 99% (100 to 1)** through batch data retrieval, while preserving data accuracy.',
-        '**Eliminated redundant API requests across 5 administrative actions** by updating frontend state without refetching entire user and session lists.',
-        '**Improved usability across screen sizes** by refining responsive layouts, typography, and dashboard interactions.',
+        'Led development of a responsive **TypeScript, Next.js, and React.js** admin dashboard for user management, session administration, and analytics.',
+        'Developed **17 FastAPI REST routes** to support administrative workflows and backend services.',
+        '**Reduced admin-list rendering time by up to 97%** through pagination in controlled browser tests with 1,000 synthetic records.',
+        '**Reduced database lookups by 99% (100 to 1)** using batch retrieval while preserving data accuracy.',
+        '**Eliminated redundant API requests across 5 administrative actions** by updating frontend state without refetching full lists.',
+        'Collaborated within an **Agile/Scrum** development team and refined responsive layouts and dashboard interactions.',
       ],
     },
   ],
@@ -226,34 +211,42 @@ export const resume = {
     },
     {
       name: 'Connect Four AI Agent',
-      subtitle: 'Python, Game Theory, Heuristics',
+      subtitle: 'Python, Minimax, Alpha-Beta Pruning',
       dates: 'Oct. 2026',
       points: [
-        'Built an adversarial agent using **Minimax** with **Alpha-Beta Pruning** for a 6x7 board.',
-        'Designed a heuristic evaluation function that prioritized strategic positioning and won **over 80% of simulated matches**.',
-        'Added **dynamic move ordering** to increase pruning and reduce computation time.',
-        'Tuned **recursion depth** to balance decision quality with real-time performance.',
+        'Developed a Python game-playing **AI agent** using **Minimax and Alpha-Beta Pruning** for a 6×7 board.',
+        'Designed a **heuristic evaluation function** to prioritize strategic positions, winning **over 80% of simulated matches**.',
+        'Implemented **dynamic move ordering and search-depth tuning** to improve pruning and real-time performance.',
       ],
     },
     {
       name: 'StudyFlow – AI Study Platform (In Progress)',
-      subtitle: 'Next.js, Supabase, Gemini API',
+      subtitle: 'Next.js, React.js, Supabase (PostgreSQL), Gemini API',
       dates: 'Jul. 2026 – Present',
       points: [
-        '**Centralized academic management** by developing a full-stack platform for organizing courses, assignments, calendars, and grades using **Next.js and Supabase**.',
-        '**Enabled semantic search across uploaded course materials** by implementing PDF extraction, text chunking, and vector embeddings.',
-        '**Automated the generation of summaries and structured study notes** by integrating the **Gemini API** with course materials.',
-        '**Protected student data** through authentication, row-level security, private storage, and ownership validation.',
-        '**Improved background processing reliability** through atomic job claiming, persistent job states, retries, and fallback handling, supported by **51 automated tests**.',
+        'Developing a **full-stack Next.js/React application** backed by **Supabase (PostgreSQL)** to manage coursework, assignments, calendars, and grades.',
+        'Built a **semantic retrieval pipeline** for course PDFs using document extraction, text chunking, and **vector embeddings**.',
+        'Integrated the **Gemini LLM API** to generate summaries and structured study notes from uploaded materials.',
+        'Protected user data through **authentication, row-level security**, private storage, and ownership validation.',
+        'Improved reliability of background processing with atomic job claims, persistent states, retries, and fallbacks, supported by **51 automated tests**.',
+      ],
+    },
+  ],
+  leadership: [
+    {
+      name: 'University of Toronto Marvel Rivals – Team & Community Leadership',
+      dates: 'Present',
+      points: [
+        'Player and **backline in-game leader** for one of North America’s top collegiate Marvel Rivals teams, coordinating **strategy and team communication** under pressure.',
+        '**Coach team members** on coordination and gameplay decisions, adapting feedback to different roles and playstyles.',
+        'Serve as **community manager**, helping organize events and coordinate communication and participation among community members.',
       ],
     },
     {
-      name: 'Coding Quest Competition',
-      subtitle: 'Competitive Programming',
+      name: 'Coding Quest Competition – 1st Overall',
       dates: 'Oct. 2022',
       points: [
-        '**Placed 1st overall** representing the International School of Kuala Lumpur in a competitive programming competition.',
-        '**Achieved multiple top-10, top-20, and top-30 global problem solves**, demonstrating algorithmic problem-solving under competition constraints.',
+        'Placed first representing the International School of Kuala Lumpur; achieved multiple top-10, top-20, and top-30 global problem solves.',
       ],
     },
   ],

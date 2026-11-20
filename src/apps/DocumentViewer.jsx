@@ -61,12 +61,14 @@ export function DocumentViewer() {
                 <strong>{job.org}</strong>
                 <span>{job.dates}</span>
               </div>
-              <em className="paper-sub">{job.role}</em>
+              <em className="paper-sub">
+                <strong>{job.role}</strong>
+              </em>
               <BulletPoints points={job.points} />
             </section>
           ))}
 
-          <h2>Software Engineering Projects</h2>
+          <h2>Software Engineering &amp; AI Projects</h2>
           {resume.projects.map((p) => (
             <section key={p.name} className="paper-entry">
               <div className="paper-row">
@@ -82,6 +84,17 @@ export function DocumentViewer() {
             </section>
           ))}
 
+          <h2>Leadership &amp; Achievements</h2>
+          {resume.leadership.map((item) => (
+            <section key={item.name} className="paper-entry">
+              <div className="paper-row">
+                <strong>{item.name}</strong>
+                <span>{item.dates}</span>
+              </div>
+              <BulletPoints points={item.points} />
+            </section>
+          ))}
+
           <h2>Technical Skills</h2>
           <dl className="paper-skills">
             {skills.map((s) => (
@@ -90,12 +103,7 @@ export function DocumentViewer() {
                 <dd>{s.items.join(', ')}</dd>
               </div>
             ))}
-            {resume.hobbies && (
-              <div>
-                <dt>Hobbies</dt>
-                <dd>{resume.hobbies}</dd>
-              </div>
-            )}
+
           </dl>
         </article>
       </div>
