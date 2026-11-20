@@ -36,12 +36,12 @@ export const COMMANDS = {
       ),
   },
   skills: {
-    description: 'my tech stack',
+    description: 'my skills',
     run: ({ print }) =>
       print(
         <Table rows={skills.map((s) => [s.category, s.items.join(', ')])} />,
         <span className="t-ok">
-          ✓ {skills.length} of {skills.length} stacks loaded
+          ✓ {skills.length} of {skills.length} categories loaded
         </span>,
       ),
   },

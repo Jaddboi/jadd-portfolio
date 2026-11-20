@@ -121,6 +121,7 @@ export const skills = [
       'Prompt Engineering',
     ],
   },
+  { category: 'Spoken Languages', items: ['English and Arabic (Fluent)', 'Spanish (Intermediate)'] },
 ]
 
 // Each section of hobbies.txt. A string is a paragraph; an array is a list.
@@ -246,7 +247,7 @@ export const resume = {
       name: 'Coding Quest Competition – 1st Overall',
       dates: 'Oct. 2022',
       points: [
-        'Placed first representing the International School of Kuala Lumpur; achieved multiple top-10, top-20, and top-30 global problem solves.',
+        '**Placed first** representing the International School of Kuala Lumpur; achieved multiple **top-10**, top-20, and top-30 global problem solves.',
       ],
     },
   ],
