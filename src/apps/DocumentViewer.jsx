@@ -51,6 +51,11 @@ export function DocumentViewer() {
               <p className="paper-note">
                 <strong>Relevant Coursework:</strong> {ed.coursework.join(', ')}
               </p>
+              {ed.additional && (
+                <p className="paper-note">
+                  <strong>Additional Education:</strong> {ed.additional}
+                </p>
+              )}
             </section>
           ))}
 
@@ -68,7 +73,7 @@ export function DocumentViewer() {
             </section>
           ))}
 
-          <h2>Software Engineering &amp; AI Projects</h2>
+          <h2>Software Engineering Projects</h2>
           {resume.projects.map((p) => (
             <section key={p.name} className="paper-entry">
               <div className="paper-row">
@@ -95,7 +100,7 @@ export function DocumentViewer() {
             </section>
           ))}
 
-          <h2>Technical Skills</h2>
+          <h2>Technical &amp; Professional Skills</h2>
           <dl className="paper-skills">
             {skills.map((s) => (
               <div key={s.category}>
@@ -124,6 +129,7 @@ function BulletPoints({ points }) {
 }
 
 function WithBold({ text }) {
-  // Splitting on ** leaves the bold pieces in the odd positions.
-  return text.split('**').map((part, i) => (i % 2 === 1 ? <strong key={i}>{part}</strong> : part))
+  // Splitting on ** leaves the bold pieces in the odd positions. A marker is the
+  // last two of a run of stars, so "**than RRT***" keeps RRT's star in bold.
+  return text.split(/\*\*(?!\*)/).map((part, i) => (i % 2 === 1 ? <strong key={i}>{part}</strong> : part))
 }
