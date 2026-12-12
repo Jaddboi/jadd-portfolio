@@ -81,6 +81,25 @@ export const projects = [
     source: 'https://github.com/Jaddboi/Gambot',
     image: '',
   },
+  {
+    slug: 'motion-planning',
+    name: 'Sampling-Based Motion Planning',
+    tagline: 'RRT, RRT* and Informed RRT*, benchmarked head to head',
+    year: 2026,
+    description:
+      'A comparative study of three sampling-based path planners, built for CSC477 Robotics at the University of Toronto. RRT, RRT* and Informed RRT* share one framework and are benchmarked across five 600 × 600 environments, from open space to a narrow passage, under both a fixed-iteration and a fixed-time budget. With 5,000 iterations, Informed RRT* found paths 26.4% shorter than RRT and ran 34.8% faster than RRT*.',
+    highlights: [
+      'RRT* parent selection and rewiring, with cost changes propagated to descendants',
+      'Informed RRT* sampling restricted to an ellipse once a first path is found',
+      'A seeded benchmark of 1,350 runs: 5 environments, 3 scenarios and 15 seeds',
+      'An analysis script producing 42 tables and figures, including convergence over time',
+      '29 automated unit tests covering collisions, rewiring, sampling and reproducibility',
+    ],
+    stack: ['Python', 'NumPy', 'Pandas', 'Matplotlib', 'OpenCV'],
+    live: '',
+    source: 'https://github.com/Jaddboi/Sampling-Based-Motion-Planning',
+    image: `${import.meta.env.BASE_URL}screenshots/motion-planning.webp`,
+  },
 ]
 
 export const skills = [
